@@ -41,11 +41,13 @@ Struktur berkas:
 
 ## Cara Menjalankan
 
-1. Buka proyek melalui IntelliJ IDEA.
-2. Pastikan seluruh file Kotlin tersedia.
-3. Buka `Main.kt`.
-4. Jalankan program menggunakan tombol Run.
+1. Ekstrak folder `TP6_MiniProject_Filbert`.
+2. Buka IntelliJ IDEA, lalu pilih **File → Open** dan pilih folder proyek tersebut (folder yang berisi `settings.gradle.kts`).
+3. Jika IntelliJ meminta sinkronisasi Gradle, pilih **Load/Trust Project** dan tunggu proses selesai. Pastikan plugin Kotlin aktif dan gunakan JDK 17 atau lebih baru.
+4. Buka `src/Main.kt`, lalu klik ikon Run di samping fungsi `main`.
 5. Pilih menu sesuai kebutuhan.
+
+Alternatif melalui terminal dari folder proyek: `gradle run` (setelah Gradle tersedia).
 
 ## Contoh Penggunaan atau Output
 
@@ -125,4 +127,4 @@ Rencana pengembangan:
 
 ## Repository GitHub
 
-https://github.com/raphaelgavier-lang/TP6_MiniProject_Gilbert
+https://github.com/raphaelgavier-lang/TP6_MiniProject_Filbert

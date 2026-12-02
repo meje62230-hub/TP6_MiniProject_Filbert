@@ -1,4 +1,3 @@
-
 import java.io.File
 
 fun main() {
@@ -19,7 +18,12 @@ fun main() {
         println("0. Keluar")
         print("Pilihan: ")
 
-        pilihan = readLine()?.toIntOrNull() ?: -1
+        val input = readLine() ?: run {
+            Penyimpanan.simpan(file, daftar)
+            println("\nInput ditutup. Data disimpan. Program selesai.")
+            return
+        }
+        pilihan = input.toIntOrNull() ?: -1
 
         when (pilihan) {
             1 -> {
